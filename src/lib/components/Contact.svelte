@@ -1,7 +1,7 @@
 <script>
 	import { _ } from 'svelte-i18n';
-	import { reveal } from '$lib/actions/reveal.js';
-	import { contact } from '$lib/data/links.js';
+	import { reveal } from '#lib/actions/reveal.js';
+	import { contact } from '#lib/data/links.js';
 </script>
 
 <section

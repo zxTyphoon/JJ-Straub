@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project overview
 
-Marketing/portfolio website for actor JJ Straub (www.jjstraub.com) — a SvelteKit 2 / Svelte 5 single-page site with a bespoke "cinematic editorial" Tailwind theme, deployed to Vercel.
+Marketing/portfolio website for actor JJ Straub (www.jjstraub.com) — a SvelteKit 3 / Svelte 5 single-page site (config lives in `vite.config.js`; `#lib/*` is a package.json subpath import) with a bespoke "cinematic editorial" Tailwind theme, deployed to Vercel.
 
 ## Commands
 

@@ -1,8 +1,8 @@
 <script>
 	import { onMount } from 'svelte';
 	import { _ } from 'svelte-i18n';
-	import { works, categories } from '$lib/data/portfolio.js';
-	import { reveal } from '$lib/actions/reveal.js';
+	import { works, categories } from '#lib/data/portfolio.js';
+	import { reveal } from '#lib/actions/reveal.js';
 	import WorkItem from './WorkItem.svelte';
 	import Lightbox from './Lightbox.svelte';
 

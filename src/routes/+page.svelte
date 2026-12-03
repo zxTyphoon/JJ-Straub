@@ -1,10 +1,10 @@
 <script>
-	import Hero from '$lib/components/Hero.svelte';
-	import Work from '$lib/components/Work.svelte';
-	import About from '$lib/components/About.svelte';
-	import Contact from '$lib/components/Contact.svelte';
+	import Hero from '#lib/components/Hero.svelte';
+	import Work from '#lib/components/Work.svelte';
+	import About from '#lib/components/About.svelte';
+	import Contact from '#lib/components/Contact.svelte';
 	import { locale, _ } from 'svelte-i18n';
-	import { aboutPortrait } from '$lib/data/portfolio.js';
+	import { aboutPortrait } from '#lib/data/portfolio.js';
 
 	// Social preview: the full About portrait centred on a dark 1200×630 card, so wide
 	// previews (Facebook, LinkedIn, X) show it uncropped and square thumbnails
