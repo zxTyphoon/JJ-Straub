@@ -1,8 +1,8 @@
 <script>
 	import { _ } from 'svelte-i18n';
-	import { reveal } from '$lib/actions/reveal.js';
-	import { contact, socials } from '$lib/data/links.js';
-	import { aboutPortrait } from '$lib/data/portfolio.js';
+	import { reveal } from '#lib/actions/reveal.js';
+	import { contact, socials } from '#lib/data/links.js';
+	import { aboutPortrait } from '#lib/data/portfolio.js';
 
 	$: facts = [
 		{

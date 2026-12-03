@@ -2,7 +2,7 @@
 	import { createEventDispatcher } from 'svelte';
 	import { fly } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
-	import { reveal } from '$lib/actions/reveal.js';
+	import { reveal } from '#lib/actions/reveal.js';
 
 	export let work;
 	export let index = 0;

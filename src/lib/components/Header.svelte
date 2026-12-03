@@ -1,7 +1,7 @@
 <script>
 	import { onMount } from 'svelte';
 	import { locale, _ } from 'svelte-i18n';
-	import { socials } from '$lib/data/links.js';
+	import { socials } from '#lib/data/links.js';
 
 	let scrolled = false;
 	let menuOpen = false;
