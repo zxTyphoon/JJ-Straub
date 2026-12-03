@@ -6,10 +6,13 @@
 	import Footer from '#lib/components/Footer.svelte';
 	import ScrollToTop from '#lib/components/ScrollToTop.svelte';
 
-	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
-	import { injectAnalytics } from '@vercel/analytics/sveltekit';
+	import { browser } from '$app/environment';
+	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit-next';
+	// ponytail: @vercel/analytics/sveltekit still imports $app/stores (removed in Kit 3);
+	// the generic inject auto-tracks pageviews. Switch back once it ships a Kit 3 entry.
+	import { inject } from '@vercel/analytics';
 
-	injectAnalytics();
+	if (browser) inject({ framework: 'sveltekit' });
 	injectSpeedInsights();
 </script>
 
