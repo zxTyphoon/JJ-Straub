@@ -309,8 +309,8 @@ export const works = [
 		alt: 'JJ Straub: Kalt graut der Morgen',
 		title: 'Kalt graut der Morgen',
 		role: 'Grandpa',
-		category: 'character'
-		//video coming
+		category: 'character',
+		video: `${blob}/JJStraub-Kalt-graut-der-Morgen.mp4`
 	},
 	{
 		src: `${blob}/JJStraub-Kommissar.webp`,
@@ -382,7 +382,8 @@ export const works = [
 		alt: 'JJ Straub: Schwarze 9',
 		title: 'Schwarze 9',
 		role: 'Kernel',
-		category: 'character'
+		category: 'character',
+		video: `${blob}/JJStraub-Schwarze-9.mp4`
 	},
 	{
 		src: `${blob}/JJStraub-Pavlo-head1.webp`,
