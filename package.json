@@ -34,7 +34,7 @@
 		"@vercel/analytics": {
 			"@sveltejs/kit": "^3.4.1"
 		},
-		"tar": "^8.1.1",
+		"tar": "^8.2.3",
 		"esbuild": "^0.25.0"
 	},
 	"dependencies": {
